@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BMG855 Operations Test Learning Page</title>
+  <style>
+    :root {
+      --ink: #172026;
+      --muted: #5d6974;
+      --line: #d9e1e8;
+      --paper: #f7f9fb;
+      --panel: #ffffff;
+      --blue: #1d5f8f;
+      --blue-soft: #e6f0f7;
+      --green: #0f7a55;
+      --green-soft: #e6f5ef;
+      --amber: #9a5b00;
+      --amber-soft: #fff3dc;
+      --red: #b83333;
+      --shadow: 0 12px 30px rgba(24, 39, 54, 0.08);
+      --radius: 8px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.45;
+    }
+
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .shell {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 18px 0 14px;
+    }
+
+    h1 {
+      font-size: clamp(1.25rem, 2vw, 1.9rem);
+      margin: 0;
+      letter-spacing: 0;
+    }
+
+    .subhead {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .exam-chip {
+      border: 1px solid var(--line);
+      background: var(--blue-soft);
+      color: #123d5f;
+      padding: 8px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-bottom: 10px;
+    }
+
+    .tab {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      padding: 9px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .tab[aria-selected="true"] {
